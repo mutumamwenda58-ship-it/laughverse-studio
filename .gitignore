@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+__pycache__/
+*.pyc
+.venv/
+venv/
+outputs/
+cloud_jobs/
+*.mp4
+*.wav
+*.zip
